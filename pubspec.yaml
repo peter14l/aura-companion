@@ -1,0 +1,29 @@
+name: aura_companion
+description: "AURA HomeOS Companion App — The Nervous System"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+  dio: ^5.8.0+1
+  shared_preferences: ^2.5.5
+  flutter_local_notifications: ^22.0.1
+  intl: ^0.20.2
+  lucide_icons_flutter: ^3.1.15
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.14
+  riverpod_generator: ^2.6.3
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
